@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>晶泰控股 02228.HK 策略日报 · 2026-12-18</title>
+<style>
+:root { color-scheme: light dark; --up:#d92d20; --down:#0a8f5b; --flat:#b54708; --blue:#2f6feb; }
+* { box-sizing: border-box; }
+body { margin:0; padding:24px 12px 56px; background:#f3f5f8; color:#1f2328;
+  font-family:"PingFang SC","Microsoft YaHei UI","Microsoft YaHei",-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:15px; line-height:1.7; -webkit-text-size-adjust:100%; }
+.wrap { max-width:860px; margin:0 auto; }
+.card { background:#fff; border:1px solid #e3e7ec; border-radius:16px; padding:22px 24px; margin-bottom:16px;
+  box-shadow:0 1px 3px rgba(16,24,40,.05); }
+header.card { padding:20px 24px; }
+.brandline { display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px; margin-bottom:10px; }
+h1 { font-size:22px; margin:0; letter-spacing:.2px; }
+.pill { display:inline-block; font-size:12px; padding:2px 10px; border-radius:999px; background:#eef4ff; color:#1d4ed8; border:1px solid #d6e4ff; white-space:nowrap; }
+.pill.gray { background:#f3f4f6; color:#4b5563; border-color:#e5e7eb; }
+.hero { display:flex; flex-wrap:wrap; align-items:baseline; gap:6px 14px; margin-top:4px; }
+.price { font-size:34px; font-weight:700; letter-spacing:.5px; }
+.chg { font-size:16px; font-weight:600; }
+.up { color:var(--up); } .down { color:var(--down); } .flat { color:var(--flat); } .neutral { color:#4b5563; }
+.sub { color:#6b7480; font-size:12.5px; margin-top:2px; }
+.verdict { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin:14px 0 4px; }
+.stat { background:#f8fafc; border:1px solid #e6eaf0; border-radius:12px; padding:10px 12px; }
+.stat .k { font-size:12px; color:#6b7480; }
+.stat .v { font-size:22px; font-weight:700; line-height:1.35; }
+.stat .n { font-size:12px; color:#6b7480; }
+.read { margin:12px 0 0; padding:10px 14px; background:#f8fafc; border-left:3px solid #cbd5e1; border-radius:8px; font-size:14px; }
+h2 { font-size:17px; margin:0 0 12px; padding-bottom:8px; border-bottom:1px solid #edf0f3; }
+h3 { font-size:14.5px; margin:16px 0 8px; color:#374151; }
+p { margin:8px 0; }
+table { border-collapse:collapse; width:100%; font-size:13.5px; }
+th, td { border:1px solid #e5e8ec; padding:7px 9px; text-align:left; vertical-align:top; }
+th { background:#f7f8fa; font-weight:600; white-space:nowrap; }
+tr:nth-child(even) td { background:#fbfcfd; }
+.num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.tblwrap { overflow-x:auto; -webkit-overflow-scrolling:touch; }
+.formula { background:#f8fafc; border:1px dashed #cbd5e1; border-radius:10px; padding:10px 14px; font-size:13.5px; color:#334155; margin-top:12px; }
+.formula code { font-family:Consolas,"Cascadia Mono",monospace; font-size:13px; color:#0f172a; }
+.chips { display:flex; flex-wrap:wrap; gap:8px; margin:6px 0 2px; }
+.chip { display:inline-flex; align-items:center; gap:6px; border-radius:999px; padding:4px 11px; font-size:13px; border:1px solid #e5e7eb; background:#f9fafb; }
+.chip.bull { background:#fff1f0; border-color:#fecaca; color:#b42318; }
+.chip.bear { background:#ecfdf3; border-color:#bbf7d0; color:#067647; }
+.chip.neutral { background:#f3f4f6; color:#4b5563; }
+.chip.warn { background:#fffaeb; border-color:#fde68a; color:#b54708; }
+.ev { border:1px solid #e5e8ec; border-radius:10px; padding:10px 14px; margin:8px 0; background:#fbfcfd; }
+.ev b { display:inline-block; margin-right:6px; }
+.ev .d { color:#5b6470; font-size:13px; }
+.muted { color:#6b7480; font-size:13px; }
+ul.kv { margin:8px 0; padding-left:20px; }
+ul.kv li { margin:4px 0; font-size:13.5px; }
+.foot { color:#6b7480; font-size:12.5px; text-align:center; margin-top:18px; }
+.warnbox { font-size:13px; color:#8a5a00; background:#fff9ec; border:1px dashed #f0d9a8; border-radius:10px; padding:12px 14px; }
+@media (max-width:560px) {
+  body { padding:14px 8px 40px; }
+  .card { padding:16px 14px; border-radius:14px; }
+  h1 { font-size:19px; }
+  .price { font-size:28px; }
+  .verdict { grid-template-columns:1fr; }
+  .stat { display:flex; align-items:baseline; gap:10px; }
+  .stat .v { font-size:19px; }
+}
+@media (prefers-color-scheme: dark) {
+  body { background:#11151a; color:#dbe2ea; }
+  .card { background:#181e26; border-color:#28313c; box-shadow:none; }
+  h2 { border-color:#28313c; } h3 { color:#c3ccd7; }
+  th { background:#1f2731; } th, td { border-color:#2a333f; }
+  tr:nth-child(even) td { background:#1b222b; }
+  .stat, .read, .formula, .ev { background:#1d2530; border-color:#2c3642; }
+  .pill { background:#1b2a44; border-color:#2b3f63; color:#9cc0ff; }
+  .pill.gray { background:#232b35; border-color:#333e4b; color:#a9b4c2; }
+  .ev .d, .muted, .sub, .stat .k, .stat .n, .foot { color:#93a0ae; }
+  .chip.neutral { background:#232b35; color:#a9b4c2; border-color:#333e4b; }
+  .chip.bull { background:#3a1d1a; border-color:#6b2b26; color:#ffb4ab; }
+  .chip.bear { background:#142c21; border-color:#1f5138; color:#7fe0b0; }
+  .chip.warn { background:#33280f; border-color:#5e4a1d; color:#f0c97a; }
+  .warnbox { background:#2a2213; border-color:#5c4a20; color:#e0c483; }
+  .formula code { color:#e2e8f0; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="card">
+    <div class="brandline">
+      <h1>晶泰控股 <span style="color:#6b7480;font-weight:600">02228.HK</span></h1>
+      <span class="pill">踢狗 · K线情绪策略</span>
+      <span class="pill gray">港股系数</span>
+      <span class="pill gray">收盘口径</span>
+    </div>
+    <div class="hero">
+      
+      <span class="price">4.810</span>
+      <span class="chg down">-2.24%</span>
+      <span class="muted">成交量 4,679 万股</span>
+    </div>
+    <div class="sub">数据日期 <b>2026-12-18</b> · 生成于 2026-12-18 17:38 · 行情源 腾讯日K（本地重采样周K）</div>
+    
+  </header>
+
+  <section class="card">
+    <h2>策略结论</h2>
+    <div class="verdict">
+      <div class="stat"><div class="k">综合情绪分</div><div class="v flat">+1.2</div><div class="n">中性震荡</div></div>
+      <div class="stat"><div class="k">调整分（含事件/风险项）</div><div class="v down">-26.8</div><div class="n">偏空倾斜</div></div>
+      <div class="stat"><div class="k">操作档位 · 当日收盘</div><div class="v" style="font-size:16px">HOLD · 观望/持有</div><div class="n">情绪分 ±55 为 BUY / SELL 阈值</div></div>
+    </div>
+    <p class="read"><b>解读：</b>日线反抽、周线未转强，资金流（QTF）偏空，调整分明显偏空，未到 ±55 的买卖阈值，策略给观望/持有。</p>
+    <p class="muted" style="margin-top:10px">周K技术分 -35.2（&lt;0，周线偏空）；
+      买入情绪门：关闭（港股样本内趋势翻多事件为负超额，不拿情绪分拦买入）。</p>
+  </section>
+
+  <section class="card">
+    <h2>评分拆解</h2>
+    <div class="tblwrap"><table>
+      <tr><th>维度</th><th class="num">得分</th><th>子项构成</th></tr>
+      <tr><td>日K 技术面</td><td class="num up"><b>+19.4</b></td><td>趋势 +45.0 · 动量 +40.0 · 形态 -42.0 · 量能 +0.0</td></tr><tr><td>周K 技术面（周线重采样）</td><td class="num down"><b>-35.2</b></td><td>趋势 -75.0 · 动量 -60.0 · 形态 +45.5 · 量能 +0.0</td></tr><tr><td>日K QTF（资金流）</td><td class="num down"><b>-15.7</b></td><td>QFlow -13.9 · TrendForce -17.2 · SmartAcc -15.8</td></tr><tr><td>周K QTF（仅展示，不计入综合分）</td><td class="num down"><b>-14.4</b></td><td>QFlow +0.6 · TrendForce -36.9 · SmartAcc +0.7</td></tr>
+    </table></div>
+    <div class="formula">
+      <b>合成公式（港股系数）：</b><br>
+      技术综合 = <code>0.8 × 日K(+19.4) + 0.2 × 周K(-35.2)</code> = <code>+8.5</code><br>
+      综合情绪分 = <code>0.7 × 技术综合(+8.5) + 0.3 × 日K QTF(-15.7)</code> = <code>+1.2</code><br>
+      调整分 = <code>情绪分(+1.2) + 事件/风险调整(-28.0)</code> = <code>-26.8</code>
+    </div>
+    <div class="tblwrap" style="margin-top:10px"><table><tr><th>调整项</th><th class="num">分值</th></tr><tr><td>QTF 事件扣分（翻空/派发）</td><td class="num down">-8.0</td></tr><tr><td>慢跌离场</td><td class="num down">-20.0</td></tr><tr><td><b>合计</b></td><td class="num"><b>-28.0</b></td></tr></table></div>
+  </section>
+
+  <section class="card">
+    <h2>近 60 个交易日走势</h2>
+    <svg viewBox="0 0 760 250" width="100%" role="img" aria-label="近60个交易日收盘走势" style="display:block;max-width:100%;height:auto"><defs><linearGradient id="cg" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#2f6feb" stop-opacity="0.22"/><stop offset="100%" stop-color="#2f6feb" stop-opacity="0.01"/></linearGradient></defs><line x1="52" y1="196.0" x2="744" y2="196.0" stroke="currentColor" stroke-opacity="0.12" stroke-dasharray="3 4"/><text x="44" y="200.0" text-anchor="end" font-size="11" fill="currentColor" opacity="0.62">4.16</text><line x1="52" y1="136.7" x2="744" y2="136.7" stroke="currentColor" stroke-opacity="0.12" stroke-dasharray="3 4"/><text x="44" y="140.7" text-anchor="end" font-size="11" fill="currentColor" opacity="0.62">5.62</text><line x1="52" y1="77.3" x2="744" y2="77.3" stroke="currentColor" stroke-opacity="0.12" stroke-dasharray="3 4"/><text x="44" y="81.3" text-anchor="end" font-size="11" fill="currentColor" opacity="0.62">7.08</text><line x1="52" y1="18.0" x2="744" y2="18.0" stroke="currentColor" stroke-opacity="0.12" stroke-dasharray="3 4"/><text x="44" y="22.0" text-anchor="end" font-size="11" fill="currentColor" opacity="0.62">8.54</text><polygon points="52,196 52.0,37.3 63.7,50.1 75.5,54.4 87.2,44.4 98.9,32.6 110.6,42.2 122.4,46.4 134.1,27.5 145.8,68.4 157.6,74.9 169.3,81.2 181.0,85.1 192.7,102.1 204.5,111.5 216.2,125.7 227.9,124.5 239.7,117.8 251.4,117.0 263.1,127.1 274.8,119.4 286.6,116.6 298.3,116.6 310.0,113.9 321.8,112.3 333.5,116.6 345.2,120.6 356.9,127.3 368.7,116.6 380.4,106.2 392.1,116.1 403.9,110.9 415.6,106.2 427.3,106.4 439.1,118.8 450.8,126.5 462.5,140.5 474.2,148.9 486.0,146.0 497.7,152.5 509.4,170.0 521.2,172.2 532.9,178.9 544.6,186.1 556.3,186.5 568.1,172.6 579.8,165.5 591.5,157.2 603.3,160.7 615.0,160.9 626.7,174.7 638.4,173.3 650.2,169.0 661.9,169.4 673.6,165.5 685.4,172.8 697.1,168.2 708.8,172.4 720.5,170.6 732.3,165.1 744.0,169.6 744.0,196" fill="url(#cg)"/><polyline points="52.0,37.3 63.7,50.1 75.5,54.4 87.2,44.4 98.9,32.6 110.6,42.2 122.4,46.4 134.1,27.5 145.8,68.4 157.6,74.9 169.3,81.2 181.0,85.1 192.7,102.1 204.5,111.5 216.2,125.7 227.9,124.5 239.7,117.8 251.4,117.0 263.1,127.1 274.8,119.4 286.6,116.6 298.3,116.6 310.0,113.9 321.8,112.3 333.5,116.6 345.2,120.6 356.9,127.3 368.7,116.6 380.4,106.2 392.1,116.1 403.9,110.9 415.6,106.2 427.3,106.4 439.1,118.8 450.8,126.5 462.5,140.5 474.2,148.9 486.0,146.0 497.7,152.5 509.4,170.0 521.2,172.2 532.9,178.9 544.6,186.1 556.3,186.5 568.1,172.6 579.8,165.5 591.5,157.2 603.3,160.7 615.0,160.9 626.7,174.7 638.4,173.3 650.2,169.0 661.9,169.4 673.6,165.5 685.4,172.8 697.1,168.2 708.8,172.4 720.5,170.6 732.3,165.1 744.0,169.6" fill="none" stroke="#2f6feb" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><polyline points="52.0,62.7 63.7,62.4 75.5,62.0 87.2,60.6 98.9,58.5 110.6,57.0 122.4,56.0 134.1,53.6 145.8,53.3 157.6,53.5 169.3,54.0 181.0,54.1 192.7,54.8 204.5,56.2 216.2,58.2 227.9,60.2 239.7,64.1 251.4,69.0 263.1,74.7 274.8,79.5 286.6,83.4 298.3,86.8 310.0,89.7 321.8,93.1 333.5,97.3 345.2,101.2 356.9,105.3 368.7,109.7 380.4,111.6 392.1,113.7 403.9,115.2 415.6,116.2 427.3,116.5 439.1,116.8 450.8,116.9 462.5,117.7 474.2,119.2 486.0,120.7 497.7,121.9 509.4,124.5 521.2,127.3 532.9,130.4 544.6,134.0 556.3,137.7 568.1,140.5 579.8,142.7 591.5,144.2 603.3,146.4 615.0,149.2 626.7,152.1 638.4,155.2 650.2,158.4 661.9,161.5 673.6,163.8 685.4,166.2 697.1,167.5 708.8,168.7 720.5,170.0 732.3,170.6 744.0,170.6" fill="none" stroke="#e8890c" stroke-width="1.6" stroke-dasharray="5 4" stroke-linejoin="round"/><circle cx="744.0" cy="169.6" r="3.6" fill="#2f6feb"/><text x="52.0" y="218" text-anchor="start" font-size="11" fill="currentColor" opacity="0.62">09-24</text><text x="403.9" y="218" text-anchor="middle" font-size="11" fill="currentColor" opacity="0.62">11-09</text><text x="744.0" y="218" text-anchor="end" font-size="11" fill="currentColor" opacity="0.62">12-18</text><text x="744" y="30" text-anchor="end" font-size="11" fill="currentColor" opacity="0.62"><tspan fill="#2f6feb">━ 收盘</tspan>　<tspan fill="#e8890c">┅ MA20</tspan></text></svg>
+  </section>
+
+  <section class="card">
+    <h2>关键指标</h2>
+    <div class="tblwrap"><table>
+      <tr><th>指标</th><th class="num">日K</th><th class="num">周K</th></tr>
+      <tr><td>MA5</td><td class="num">4.820</td><td class="num">4.752</td></tr><tr><td>MA10</td><td class="num">4.810</td><td class="num">5.383</td></tr><tr><td>MA20</td><td class="num">4.786</td><td class="num">6.476</td></tr><tr><td>MA60</td><td class="num">5.911</td><td class="num">8.509</td></tr><tr><td>MACD · DIF</td><td class="num">-0.218</td><td class="num">-0.938</td></tr><tr><td>MACD · DEA</td><td class="num">-0.282</td><td class="num">-0.803</td></tr><tr><td>MACD · 柱</td><td class="num">0.128</td><td class="num">-0.269</td></tr><tr><td>RSI14</td><td class="num">42.3</td><td class="num">30.8</td></tr><tr><td>BOLL 上轨</td><td class="num">5.155</td><td class="num">8.954</td></tr><tr><td>BOLL 下轨</td><td class="num">4.418</td><td class="num">3.997</td></tr><tr><td>量比（5日/20日）</td><td class="num">0.76</td><td class="num">0.77</td></tr><tr><td>ATR14</td><td class="num">0.287</td><td class="num">0.856</td></tr>
+    </table></div>
+    <p class="muted">日K：320 根；周K：68 根（由日K按自然周重采样合成）。量比 = 当日量 ÷ 5日均量（相对 20 日均量的比值口径见策略源码）。</p>
+  </section>
+
+  <section class="card">
+    <h2>形态与事件</h2>
+    <h3>日K 形态</h3>
+    <div class="chips"><span class="chip bear">看跌吞没 ↓ 1.2</span></div>
+    <h3>周K 形态</h3>
+    <div class="chips"><span class="chip neutral">十字星 · 0.3</span><span class="chip bull">早晨之星 ↑ 1.3</span></div>
+    <h3>触发事件（调整分依据）</h3>
+    <div class="ev"><b style="color:var(--down)">QTF 趋势翻空</b><code>trend_flip_down</code><div class="d">QTF 情绪线下穿 EMA5 信号线且转负 → 事件加成 −8</div></div><div class="ev"><b style="color:var(--down)">慢跌离场</b><code>slow_bear_exit</code><div class="d">收盘 &lt; MA60 且近 5 日 QTF 情绪至少 4 日为负 → 调整 −20（触发底部保护时 −10）</div></div>
+  </section>
+
+  <section class="card">
+    <h2>近 10 个交易日行情</h2>
+    <div class="tblwrap"><table>
+      <tr><th>日期</th><th class="num">开盘</th><th class="num">最高</th><th class="num">最低</th><th class="num">收盘</th><th class="num">涨跌幅</th><th class="num">成交量(万股)</th></tr>
+      <tr><td>2026-12-18</td><td class="num">5.050</td><td class="num">5.100</td><td class="num">4.780</td><td class="num"><b>4.810</b></td><td class="num down">-2.24%</td><td class="num">4679</td></tr><tr><td>2026-12-17</td><td class="num">4.810</td><td class="num">5.020</td><td class="num">4.805</td><td class="num"><b>4.920</b></td><td class="num up">+2.82%</td><td class="num">6100</td></tr><tr><td>2026-12-16</td><td class="num">4.735</td><td class="num">4.880</td><td class="num">4.630</td><td class="num"><b>4.785</b></td><td class="num up">+0.95%</td><td class="num">4210</td></tr><tr><td>2026-12-15</td><td class="num">4.765</td><td class="num">4.775</td><td class="num">4.640</td><td class="num"><b>4.740</b></td><td class="num down">-2.17%</td><td class="num">3149</td></tr><tr><td>2026-12-14</td><td class="num">4.780</td><td class="num">4.860</td><td class="num">4.740</td><td class="num"><b>4.845</b></td><td class="num up">+2.43%</td><td class="num">3233</td></tr><tr><td>2026-12-11</td><td class="num">4.785</td><td class="num">4.785</td><td class="num">4.625</td><td class="num"><b>4.730</b></td><td class="num down">-3.67%</td><td class="num">5159</td></tr><tr><td>2026-12-10</td><td class="num">4.815</td><td class="num">5.000</td><td class="num">4.805</td><td class="num"><b>4.910</b></td><td class="num up">+1.97%</td><td class="num">4915</td></tr><tr><td>2026-12-09</td><td class="num">4.765</td><td class="num">4.885</td><td class="num">4.735</td><td class="num"><b>4.815</b></td><td class="num down">-0.21%</td><td class="num">2701</td></tr><tr><td>2026-12-08</td><td class="num">4.720</td><td class="num">4.855</td><td class="num">4.630</td><td class="num"><b>4.825</b></td><td class="num up">+2.22%</td><td class="num">3837</td></tr><tr><td>2026-12-07</td><td class="num">4.670</td><td class="num">4.885</td><td class="num">4.630</td><td class="num"><b>4.720</b></td><td class="num up">+0.75%</td><td class="num">3867</td></tr>
+    </table></div>
+  </section>
+
+  <section class="card">
+    <h2>策略口径与系数</h2>
+    <p class="muted">本报告由「踢狗融合盯盘看板」的 K 线情绪系数层（<code>tigou_kline_sentiment.py</code>，复刻 kline-sentiment-signal PRO 口径）对 <b>02228.HK</b> 的日K（+ 周K 重采样）打分生成，系数读取自 <code>tigou_board.json → kline_sentiment</code>：</p>
+    <ul class="kv">
+      <li>港股融合：日K <b>0.8</b> / 周K <b>0.2</b>；技术面 <b>0.7</b> / QTF <b>0.3</b></li>
+      <li>技术面四维：趋势 0.35 · 动量 0.30 · 形态 0.20 · 量能 0.15</li>
+      <li>QTF 三维：QFlow 0.35 · TrendForce 0.40 · SmartAcc 0.25</li>
+      <li>港股辅助系数：买入情绪门 关闭（阈值 +20）；R1 超跌买点情绪上限 -20；卖点情绪确认 -20；S-C 需周K技术 ≥0 才算确认：是</li>
+      <li>标签分档：≥70 强烈看涨 · ≥35 偏多 · ≥−35 中性震荡 · ≥−70 偏空 · &lt;−70 强烈看空；动作档：≥+55 BUY · ≤−55 SELL · 其余 HOLD</li>
+    </ul>
+    <p class="warnbox">局限与风险：系数基于 7 只自选股（其中港股 2 只）小样本回测筛选，2026-01 之后情绪分与 10 日收益的 IC 转弱；该层只做确认/过滤/标注式打分，不单独产生买卖指令。AI/算法结论与行情数据可能存在延迟或误差，<b>仅供研究，不构成任何投资建议</b>。</p>
+  </section>
+
+  <div class="foot">晶泰控股 02228 · 策略日报 · 自动生成于 2026-12-18 17:38:14</div>
+</div>
+</body>
+</html>
